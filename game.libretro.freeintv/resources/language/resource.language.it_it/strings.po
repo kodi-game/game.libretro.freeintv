@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.freeintv\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-26 21:21i\n"
-"PO-Revision-Date: 2026-12-07 11:10+0000\n"
+"PO-Revision-Date: 2026-12-08 12:40+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-freeintv/it_it/>\n"
 "Language: it_it\n"
@@ -28,7 +28,7 @@ msgstr "FreeIntv è un core di emulazione libretro per Mattel Intellivision prog
 # Empty string with ID 30000
 msgctxt "#30001"
 msgid "Default Player 1 Controller (Restart)"
-msgstr "Controller predefinito del giocatore 1 (richiede riavvio)"
+msgstr "Controller predefinito del giocatore 1 (riavvio richiesto)"
 
 msgctxt "#30002"
 msgid "Onscreen Interactive Keypad Overlays (Restart and Touchscreen/Mouse Required)"
@@ -36,15 +36,15 @@ msgstr "Sovrapposizione di tastiera interattiva sullo schermo (riavvio e utilizz
 
 msgctxt "#30003"
 msgid "Input"
-msgstr ""
+msgstr "Input"
 
 msgctxt "#30004"
 msgid "Change controller settings."
-msgstr ""
+msgstr "Cambia le impostazioni del controller."
 
 msgctxt "#30005"
 msgid "Specify whether the Left or Right Controller is set to Player 1 as the default."
-msgstr ""
+msgstr "Specifica se il controller sinistro o destro è impostato come giocatore 1 per impostazione predefinita."
 
 msgctxt "#30006"
 msgid "Left"
@@ -52,24 +52,24 @@ msgstr "Sinistra"
 
 msgctxt "#30007"
 msgid "Right"
-msgstr ""
+msgstr "Destra"
 
 msgctxt "#30008"
 msgid "Display"
-msgstr ""
+msgstr "Display"
 
 msgctxt "#30009"
 msgid "Change display settings."
-msgstr ""
+msgstr "Cambia le impostazioni del display."
 
 msgctxt "#30010"
 msgid "Enable multi-screen mode with onscreen interactive keypad overlays (370x600 PNG files) and side-by-side game/keypad display. Changing this setting requires a core restart. Mouse or touchscreen input is required to interact with the keypad overlays."
-msgstr ""
+msgstr "Abilita la modalità multischermo con tastierini interattivi a schermo (file PNG 370x600) e visualizzazione affiancata di gioco e tastierino. La modifica di questa impostazione richiede il riavvio del core. Per interagire con i tastierini serve un mouse o un touchscreen."
 
 msgctxt "#30011"
 msgid "Disabled"
-msgstr ""
+msgstr "Disabilitato"
 
 msgctxt "#30012"
 msgid "Enabled"
-msgstr ""
+msgstr "Abilitato"
